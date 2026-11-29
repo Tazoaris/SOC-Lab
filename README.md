@@ -11,12 +11,12 @@ Node Exporter, Grafana, PromQL
 
 Each module contains the relevant configuration notes, commands, test observations, or investigation reports.
 
-01-Wazuh-SIEM - Installing Wazuh on Ubuntu Server, configuring VirtualBox networking, verifying services, and troubleshooting Dashboard access.
-02-Adding-Endpoint - Integrating a separate Windows 10 endpoint through local-network connectivity, VirtualBox NAT forwarding, and firewall configuration.
-03-Wazuh-Sysmon-Pipeline - Installing Sysmon and forwarding Windows process-creation telemetry to Wazuh.
-04-First-Custom-Detection - Creating and testing Wazuh rules, including repeated failed-authentication detection and basic incident analysis.
-05-Attacks-Simulation - Nmap reconnaissance detection, FIM, ransomware-like bulk file modifications, and a five-stage intrusion simulation with a reconstructed timeline.
-06-Grafana-Prometheus - Collecting Linux host and VM metrics with Node Exporter and Prometheus; visualizing CPU, memory, disk, network, and scrape availability in Grafana.
+- 01-Wazuh-SIEM - Installing Wazuh on Ubuntu Server, configuring VirtualBox networking, verifying services, and troubleshooting Dashboard access.
+- 02-Adding-Endpoint - Integrating a separate Windows 10 endpoint through local-network connectivity, VirtualBox NAT forwarding, and firewall configuration.
+- 03-Wazuh-Sysmon-Pipeline - Installing Sysmon and forwarding Windows process-creation telemetry to Wazuh.
+- 04-First-Custom-Detection - Creating and testing Wazuh rules, including repeated failed-authentication detection and basic incident analysis.
+- 05-Attacks-Simulation - Nmap reconnaissance detection, FIM, ransomware-like bulk file modifications, and a five-stage intrusion simulation with a reconstructed timeline.
+- 06-Grafana-Prometheus - Collecting Linux host and VM metrics with Node Exporter and Prometheus; visualizing CPU, memory, disk, network, and scrape availability in Grafana.
 
 
 Key work completed
